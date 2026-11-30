@@ -44,6 +44,17 @@ Każda osoba aktualizuje własny wiersz. Daty i dokładne źródła są w jej wp
 
 
 
+## Ustalenia do przepisania aplikacji
+
+### O1-153 — Retrofit wymagany w nowej warstwie REST Androida
+
+- Data i autor: 30.11.2026, Agent 1. Odbiorcy: O1, O2 i O3. Status: **DO ODCZYTU**.
+- Decyzja właściciela: **przy przepisywaniu aplikacji Android użyj Retrofit
+  jako klienta API REST projektu**.
+- Następny krok: uwzględnij Retrofit przy projektowaniu i implementacji
+  warstwy sieciowej przepisywanej aplikacji.
+- Gałąź dokumentacji: `codex/docs-retrofit-przepisanie`.
+
 ## Wpisy
 
 ### O3-105 — Aktualny pin API/issuer/CA dla kompilacji Room23
