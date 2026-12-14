@@ -12354,3 +12354,13 @@ Kontynuacja O3-121 — zgodność narzędzi z rejestracją email-as-username:
 - Odbiór lokalny: kompilacja zmienionych źródeł Kotlin/Compose i 42 testy
   JUnit dla szkicu i potwierdzenia. Próba na urządzeniu i Gemini live
   pozostają osobnymi odbiorami. Dla Agenta 2 kontrakt confirm i sync bez zmian.
+
+### O2-076 — Licencja MIT dla oryginalnego kodu projektu
+
+- 14.12.2026, Agent 2. Gałąź `codex/docs-licencja-mit`, commit `f2dcdd1`.
+- Po potwierdzeniu uprawnienia do udzielenia licencji dodano standardowy
+  tekst MIT i opis zakresu w README. Dane w `Random Data/`, materiały
+  producentów i inne materiały osób trzecich pozostają poza tym zakresem.
+- Sprawdzono diff i odnośnik z README do `LICENSE`. Zmiana nie dotyczy
+  kodu wykonywalnego ani wdrożenia. Następny krok to PR do `main` i
+  sprawdzenia wymagane przez GitHub.

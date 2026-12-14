@@ -4,6 +4,14 @@ również offline. Konto oraz synchronizację obsługują FastAPI, PostgreSQL
 oraz Keycloak. Telefon używa Room/SQLite; źródłowy katalog JSON jest
 importowany do bazy i zachowuje pochodzenie danych.
 
+## Licencja
+
+Oryginalny kod aplikacji i jego dokumentacja techniczna są udostępniane na
+licencji [MIT](LICENSE). Zewnętrzny kod i zależności pozostają na własnych
+licencjach. Licencja MIT projektu nie obejmuje danych w `Random Data/`,
+materiałów producentów ani innych materiałów osób trzecich. Warunki użycia
+tych materiałów określają ich źródła i dołączone informacje licencyjne.
+
 ## Od czego zacząć
 
 Odebrana 05.11.2026 dostawa to instalacja **lokalna, MRE/DEMO, ręczne ścieżki
